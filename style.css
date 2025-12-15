@@ -1,0 +1,982 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bungee+Spice&display=swap');
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: arial;
+}
+
+body {
+    background-color: black;
+    overflow-x: hidden;
+    font-size: 20px;
+}
+
+.whole-border {
+    border: none;
+    border-right: 2px solid white;
+    border-left: 2px solid white;
+    margin: 0px 20px;
+}
+
+nav {
+    width: 100%;
+    height: 80px;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 5px 20px;
+}
+
+.head {
+    margin-right: auto;
+    /* color: rgb(164, 13, 164); */
+    font-size: 1.4em;
+    letter-spacing: 2px;
+    font-family: "Bungee Spice", sans-serif;
+}
+.head span{
+          font-family: "Bungee Spice", sans-serif;
+          font-size: 2em;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    font-size: 0.9em;
+    
+
+}
+
+nav button {
+    background-color: rgb(75, 14, 75);
+    padding: 10px 35px;
+    font-size: 0.8em;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px rebeccapurple;
+    margin-left: 80px;
+    animation: blur 5s linear infinite;
+    transition: all 1s;
+}
+
+nav button a {
+    color: white;
+    text-decoration: none;
+    font-size: 1em;
+    font-weight: 500;
+}
+
+
+nav button:hover {
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+nav header a {
+    text-decoration: none;
+    /* color: black; */
+    color: white;
+    transition: 0.3s;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 1em;
+    font-weight: 500;
+}
+
+nav header a:hover {
+    color: rgb(164, 13, 164);
+    transform: scale(1.1);
+    
+
+}
+
+.logo {
+    margin-top: 10px;
+    width: 30px;
+    height: 30px;
+}
+
+@keyframes nav {
+    from {
+        transform: translateY(-40px);
+
+    }
+}
+
+.container {
+    width: 100%;
+    height: 670px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    /* background-color: rgb(92, 188, 226); */
+    background-image: url("img/background-img1.avif");
+
+}
+
+.box1 {
+    width: 50%;
+    height: fit-content;
+    animation: box1 2s linear 1;
+    margin-top: 50px;
+}
+
+.name1 {
+    width: 240px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    margin-top: 150px;
+    font-size: 1.4em;
+    font-weight: 700;
+}
+.box1 h3{
+    color: white;
+    margin:10px 0px;
+    font-size: 1.8em;
+}
+
+.name-animation {
+    display: flex;
+    align-items: end;
+    justify-content: start;
+    padding-bottom: 20px;
+}
+
+.box {
+
+    height: 29px;
+    font-size: 1.3em;
+    align-items: center;
+    overflow: hidden;
+    width: 180px;
+    font-family: "Handlee", cursive;
+    color: blueviolet;
+}
+
+.box article {
+    animation-duration: 4s;
+    animation-name: developer;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+@keyframes developer {
+    0% {
+        transform: translateY(0);
+         color:rgb(0, 238, 255);
+    }
+
+    20% {
+        transform: translateY(0);
+    }
+
+    40% {
+        transform: translateY(-29.5px);
+        /* color: aqua; */
+    }
+
+    60% {
+        transform: translateY(-29.5px);
+        color:lightgoldenrodyellow ;
+    }
+
+    80% {
+        transform: translateY(0.5px);
+        /* color: blueviolet; */
+    }
+
+    100% {
+        transform: translateY(0.5px);
+        color:rgb(0, 238, 255);
+    }
+}
+
+.box1 p {
+    color: white;
+    margin-top: 5px;
+    line-height: 35px;
+    text-align: justify;
+    font-size: 0.9em;
+    font-weight: 700;
+}
+
+@keyframes blur {
+    10% {
+        box-shadow: 0px 0px 10px blueviolet;
+    }
+
+    20% {
+        box-shadow: 0px 0px 10px forestgreen;
+    }
+
+    30% {
+        box-shadow: 0px 0px 10px red;
+    }
+
+    40% {
+        box-shadow: 0px 0px 10px pink;
+    }
+
+    50% {
+        box-shadow: 0px 0px 10px yellow;
+    }
+
+    60% {
+        box-shadow: 0px 0px 10px black;
+    }
+
+    70% {
+        box-shadow: 0px 0px 10px palevioletred;
+    }
+
+    80% {
+        box-shadow: 0px 0px 10px aqua;
+    }
+
+    90% {
+        box-shadow: 0px 0px 10px palegreen;
+    }
+
+    100% {
+        box-shadow: 0px 0px 10px lightsteelblue;
+    }
+}
+
+.container .btn {
+    width: 100px;
+    height: 30px;
+    border-radius: 20px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    margin: 40px 0px;
+    animation: blur 5s linear infinite;
+}
+
+.container .btn:hover {
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+.container .btn h2 {
+    display: flex;
+    align-items: center;
+}
+
+.container .btn a {
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+}
+
+.container .me {
+    width: 350px;
+    height: 350px;
+    backdrop-filter: blur(2px);
+    box-shadow: 0px 0px 20px rgb(6, 8, 9);
+    background-color: purple;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 150px;
+    animation: img 5s linear infinite backwards;
+}
+
+@keyframes img {
+    33% {
+        transform: translateY(-5px);
+        box-shadow: 0px 0px 10px black;
+        background-color: aqua;
+    }
+
+    66% {
+        transform: translateY(5px);
+        box-shadow: 0px 0px 10px white;
+        background-color: burlywood;
+
+    }
+
+    100% {
+        transform: translateY(0px);
+        box-shadow: 0px 0px 10px black;
+        background-color: darkblue;
+
+    }
+}
+
+.container .me img {
+    width: 600px;
+    height: 460px;
+    margin-bottom: 110px;
+    border-radius:50%;
+}
+
+.side {
+    position: absolute;
+    left: 1300px;
+}
+
+/* About */
+.about {
+    margin-top: 50px;
+}
+.about-1{
+    color: white;
+}
+.about-1 span{
+     font-size: 1.8em;
+     
+}
+.about h2 {
+    font-size: 1.4em;
+    color: white;
+    text-align: center;
+    font-weight: 700;
+}
+
+.container1 {
+    width: 100%;
+      height: 650px;
+    display: flex;
+    color: white;
+    justify-content: space-around;
+    align-items: center;
+    gap: 200px;
+    flex-wrap: wrap;
+  
+}
+
+.main1 {
+    height: 200px;
+    width: 200px;
+    perspective: 1000px;
+    margin-top: 20px;
+}
+
+.cube {
+    height: 100%;
+    width: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transform: translateZ(-100px) rotateX(35deg) rotateY(-47deg);
+    animation: cube 16s linear infinite alternate;
+}
+
+@keyframes cube {
+    100% {
+        transform: translateZ(-100px) rotateX(359deg) rotateY(313deg);
+    }
+}
+
+.cube_faces {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 6px;
+    backface-visibility: hidden;
+    border: 2px solid white;
+}
+
+.front {
+    transform: translateZ(100px);
+    background-image: url("img/html-removebg-preview.png");
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.back {
+    transform: rotateY(-180deg) translateZ(99px);
+    background-image: url("img/css-removebg-preview.png");
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.top {
+    transform: rotateX(90deg) translateZ(99px);
+    background-image: url("img/javascript-removebg-preview.png");
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.bottom {
+    transform: rotateX(-90deg) translateZ(99px);
+    background-image: url("img/python.png");
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.right {
+    transform: rotateY(90deg) translateZ(99px);
+    background-image: url("img/dj-removebg-preview.png");
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.left {
+    transform: rotatey(-90deg) translateZ(99.2px);
+    background-image: url("img/boot-removebg-preview.png");
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.container1 .about-me {
+    width: 50%;
+}
+
+.container1 .about-me p {
+    font-size: 1.3em;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    line-height: 2em;
+    padding: 0px 20px;
+    text-align: justify;
+}
+
+.container1 .about-me strong {
+    font-size: 2em;
+}
+
+.container1 .about-me h2 {
+    text-align: center;
+    color: purple;
+    margin: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/* Skills */
+.container3 {
+    width: 100%;
+    margin: 20px 0px 50px 0px;
+}
+
+.container3 .skill h2 {
+    color: white;
+    text-align: center;
+    font-size: 1.7em;
+}
+.container3 .skill span {
+    font-size: 2em;
+}
+
+ .container3 .skill-pic {
+    width: 100%;
+    display: flex;
+    justify-content:center;
+    margin-top: 30px;
+    flex-wrap: wrap;
+    row-gap: 60px;
+    column-gap: 150px;
+
+} 
+.container3 .skill-pic .image{
+    width: 260px;
+    height: 350px;
+    border: 2px solid white;
+    text-align: center;
+    border-radius: 10px;
+    transition: all 0.5s;
+}
+.container3 .skill-pic .image:hover{
+    box-shadow: 0px 0px 40px purple;
+     transform: scale(1.1);
+}
+.container3 .skill-pic .image img {
+    width: 200px;
+    height: 200px;
+    display: block;
+    margin:30px auto;
+}
+.container3 .skill-pic .image button{
+    padding: 8px 40px;
+    background-color:rgb(79, 73, 119);
+    border-radius: 20px;
+    border: none;
+    color: white;
+    font-size: 1.2em;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 200;
+    margin-top: 20px;
+    transition: all 0.5s;
+}
+.container3 .skill-pic .image button:hover{
+   
+    box-shadow: 0px 0px 20px white;
+   
+
+}
+
+                                    /* project */
+.project {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.project-head {
+    color: white;
+    text-align: center;
+    font-weight: 700;
+    font-size: 1.7em;
+}
+.project-head span{
+    font-size: 2em;
+}
+
+.project-box-1 {
+    width: 100%;
+    margin-top: 230px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.first-img {
+    width: 300px;
+    height: 250px;
+    border-radius: 10px;
+    position: relative;
+    cursor: pointer;
+    transform: skewY(-10deg);
+    transition: 2s;
+}
+
+.first-img:hover {
+    transform: translateY(70px);
+    transition: 2s;
+}
+
+.project-hover {
+    position: absolute;
+}
+
+.first-img .p-front {
+    width: 100%;
+    height: 100%;
+}
+
+.first-img .p-back:hover {
+    transform: translateY(-250px);
+    transition: all 2s ease-in-out;
+}
+
+.first-img .p-front img {
+    width: 100%;
+    height: 100%;
+    border-radius: 25px;
+}
+
+.first-img .p-back {
+    width: 100%;
+    height: 100%;
+    border-radius: 25px;
+    text-align: center;
+    padding-top: 35%;
+    backdrop-filter: blur(5px);
+    border: 5px solid black;
+    transition: all 2s ease-in-out;
+    position: relative;
+    bottom: 4px;
+    right: 4px;
+
+}
+
+.first-img .p-back:hover {
+    border: 5px solid white;
+    transition: all 2s ease-in-out;
+}
+
+.first-img .p-back p {
+    width: 100%;
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.6em;
+    font-weight: 700;
+    color: black;
+}
+
+.first-img .p-back p:hover {
+    color: white;
+    transition: all 1.5s ease-in-out;
+}
+
+.project .content {
+    width: 900px;
+    color: white;
+
+}
+
+.project .content h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.2em;
+    padding: 0px 10px 5px;
+}
+
+.project .content p {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1em;
+    text-align: justify;
+    padding: 10px;
+    line-height: 37px;
+}
+
+.project .content button {
+    padding: 2px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+    margin-left: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.project-hr {
+    margin-top: 100px;
+}
+
+/* Education */
+.education {
+    width: 100%;
+    text-align: center;
+    align-items: center;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    padding-bottom:70px;
+}
+
+.edu {
+    color: white;
+    text-align: center;
+    font-weight: 700;
+    margin:30px 30px 50px;
+    font-size: 1.7em;
+}
+.edu span{
+    font-size: 2em;
+}
+
+.mark p {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.5em;
+    font-weight: 700;
+}
+
+.mark img {
+    width: 250px;
+    height: 250px;
+}
+
+/* contact  */
+.contact {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.contact-head {
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+    font-size: 1.7em;
+}
+.contact-head span{
+    font-size: 2em;
+}
+
+.contact .contact-img img {
+    width: 300px;
+    transition: 0.5s;
+}
+
+.contact .contact-img img:hover {
+    transform: scale(1.1);
+
+}
+
+
+@media screen and (max-width:475px) {
+    body {
+        font-size: 10px
+    }
+
+    nav {
+        padding:none;
+        height: 40px;
+    }
+
+    .head {
+        margin-right: 0px;
+    }
+
+    header {
+        gap: 5px;
+        font-size: 0.7em;
+    
+    }
+
+    nav button {
+        margin-left: 2px;
+        font-size: 0.5em;
+        padding: 5px;
+    }
+             /* home  */
+    .container {
+        justify-content: space-around;
+        height: fit-content;
+    }
+
+    .box1 {
+        margin-top: 10px;
+    }
+
+    .name1 {
+        margin-top: 10px;
+        font-family: "Handlee", cursive;
+    }
+    .box{
+        display: none;
+    }
+    .box1 p{
+        margin-top: 0px;
+        line-height: 20px;
+    }
+    .container .btn {
+        width: 80px;
+        height: 25px;
+        margin:20px 0px;
+    }
+    .container .me {
+        margin: 20px;
+        width: 200px;
+        height: 200px;
+    }
+    .container .me img {
+    width: 400px;
+    height: 200px;
+    margin-top: 100px;
+    } 
+                    /* About  */
+    .about {
+    margin-top: 20px;
+    }
+    .container1{
+        height: fit-content;
+    }
+    .main1 {
+        width: 200px;
+        height: 200px;
+        margin-top: 100px;
+    }
+    .container1 .about-me h2 {
+    margin:0px 0px 10px;
+    }
+    .container1 .about-me p {
+        padding: 0px;
+         font-size: 1em;
+            line-height: 3em;
+
+    }
+    .container1 .about-me {
+    width: 90%;
+    margin-bottom: 20px;
+}
+                 /* skills */
+
+    .container3 .skill-pic img {
+    width: 100px;
+    width: 100px;
+}
+.container3 .skill-pic {
+    gap: 30px;
+}
+                   /* project  */
+    .project{
+        height: fit-content;
+    }
+
+    .project-box-1 {
+    margin-top: 60px;
+    }
+    
+.first-img {
+    width: 150px;
+    height: 100px;
+    margin-bottom: 50px;
+    border-radius: 2px;
+}
+.first-img:hover {
+    transform: translateY(40px);
+    transition: 2s;
+}
+.first-img .p-back {
+    border:3px solid black;
+}
+.first-img .p-back:hover {
+    transform: translateY(-100px);
+    transition: all 2s ease-in-out;
+}
+.project-hr {
+    margin-top: 40px;
+}
+               /* education */
+.education{
+    height: 200px;
+}
+.mark img {
+    width: 100px;
+    height: 100px;
+}
+      /* contact  */
+    .contact .contact-img img {
+    width: 100px;
+}  
+}
+@media screen and (min-width:475.5px) and (max-width:768px){
+    body {
+        font-size: 10px
+    }
+
+    nav {
+        height: 40px;
+    }
+
+    .head {
+        margin-right: 250px;
+    }
+
+    header {
+        gap: 40px;
+        font-size: 0.7em;
+    
+    }
+
+    nav button {
+        margin-left: 2px;
+        font-size: 0.5em;
+        padding: 5px;
+    }
+             /* home  */
+    .container {
+        justify-content: space-around;
+        height: fit-content;
+    }
+
+    .box1 {
+        margin-top: 10px;
+    }
+
+    .name1 {
+        margin-top: 10px;
+        font-family: "Handlee", cursive;
+    }
+    .box{
+        display: none;
+    }
+    .box1 p{
+        margin-top: 0px;
+        line-height: 20px;
+    }
+    .container .btn {
+        width: 80px;
+        height: 25px;
+        margin:20px 0px;
+    }
+    .container .me {
+        margin: 20px;
+        width: 200px;
+        height: 200px;
+    }
+    .container .me img {
+    width: 200px;
+    height: 200px;
+    } 
+                    /* About  */
+    .about {
+    margin-top: 20px;
+    }
+    .container1{
+        height: fit-content;
+    }
+    .main1 {
+        width: 200px;
+        height: 200px;
+        margin-top: 100px;
+    }
+    .container1 .about-me h2 {
+    margin:0px 0px 10px;
+    }
+    .container1 .about-me p {
+        padding: 0px;
+         font-size: 1em;
+            line-height: 3em;
+
+    }
+    .container1 .about-me {
+    width: 90%;
+    margin-bottom: 20px;
+}
+                 /* skills */
+
+    .container3 .skill-pic img {
+    width: 100px;
+    width: 100px;
+}
+.container3 .skill-pic {
+    gap: 30px;
+}
+                   /* project  */
+    .project{
+        height: fit-content;
+    }
+
+    .project-box-1 {
+    margin-top: 60px;
+    }
+    
+.first-img {
+    width: 150px;
+    height: 100px;
+    margin-bottom: 50px;
+    border-radius: 2px;
+}
+.first-img:hover {
+    transform: translateY(40px);
+    transition: 2s;
+}
+.first-img .p-back {
+    border:3px solid black;
+}
+.first-img .p-back:hover {
+    transform: translateY(-100px);
+    transition: all 2s ease-in-out;
+}
+.project-hr {
+    margin-top: 40px;
+}
+               /* education */
+.education{
+    height: 200px;
+}
+.mark img {
+    width: 100px;
+    height: 100px;
+}
+      /* contact  */
+    .contact .contact-img img {
+    width: 100px;
+}  
+}
